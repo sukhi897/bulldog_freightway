@@ -1,6 +1,7 @@
 # bulldog_freightway_inc
 
 Bussiness Card App for Bulldog Freightway Inc.
+A simple single screen app digitally serving information for the business.
 
 ## Getting Started
 
